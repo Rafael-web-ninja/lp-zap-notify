@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZapNotify — Automação de Notificações para WooCommerce via WhatsApp</title>
+    <meta name="description"
+        content="Automatize mensagens, PDFs e notificações no WhatsApp sempre que o status do pedido mudar no WooCommerce com o ZapNotify.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="ZapNotify Início">
+                <img src="logo.png" alt="ZapNotify" class="logo-img" height="34">
+            </a>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#produto" class="nav-link">Produto</a></li>
+                    <li><a href="#como-funciona" class="nav-link">Como funciona</a></li>
+                    <li><a href="#precos" class="nav-link">Preços</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#precos" class="btn btn-primary">Começar agora &rarr;</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <!-- Left Column: Copy & CTAs -->
+            <div class="hero-content fade-up">
+                <div class="eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    AUTOMAÇÃO DE NOTIFICAÇÕES PARA WOOCOMMERCE
+                </div>
+                <h1 class="hero-title">
+                    Sua loja atualiza.<br>
+                    Seu cliente <span class="text-green">já sabe.</span>
+                </h1>
+                <p class="hero-description">
+                    Automatize mensagens, PDFs e notificações no WhatsApp sempre que o status do pedido mudar no
+                    WooCommerce.
+                </p>
+
+                <div class="woo-integration-badge">
+                    <span class="badge-woo">WOO</span>
+                    <span class="badge-text">Integração disponível hoje: <strong>WooCommerce</strong></span>
+                </div>
+
+                <div class="hero-ctas">
+                    <a href="#precos" class="btn btn-primary btn-large">Começar agora &rarr;</a>
+                    <a href="#como-funciona" class="btn btn-secondary btn-large">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 5V19L19 12L8 5Z" fill="currentColor" />
+                        </svg>
+                        Ver demonstração
+                    </a>
+                </div>
+
+                <ul class="hero-benefits">
+                    <li>
+                        <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 6L9 17L4 12" stroke="#2DF58C" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Mensagens automáticas
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 6L9 17L4 12" stroke="#2DF58C" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Envio de PDFs
+                    </li>
+                    <li>
+                        <svg class="check-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 6L9 17L4 12" stroke="#2DF58C" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Menos trabalho manual
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Column: Interactive SaaS Mockup -->
+            <div class="hero-mockup fade-up">
+                <div class="mockup-frame">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mockup-title">ZapNotify — Dashboard WooCommerce</div>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <!-- Sidebar -->
+                        <aside class="dash-sidebar">
+                            <div class="dash-logo">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                                    <path
+                                        d="M21 11.5C21 16.75 16.75 21 11.5 21C9.6 21 7.8 20.4 6.3 19.4L3 20.5L4.1 17.2C3.1 15.7 2.5 13.9 2.5 12C2.5 6.75 6.75 2.5 12 2.5C17.25 2.5 21 6.75 21 11.5Z"
+                                        fill="#0D1A2C" stroke="#2DF58C" stroke-width="2" />
+                                    <path d="M13 7L8.5 13.5H12L11 17.5L15.5 11H12L13 7Z" fill="#2DF58C" />
+                                </svg>
+                                <span>ZapNotify</span>
+                            </div>
+                            <nav class="dash-menu" aria-label="Menu de demonstração">
+                                <div class="dash-item active">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                                        <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                                        <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                                        <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                                    </svg>
+                                    <span>Visão geral</span>
+                                </div>
+                                <div class="dash-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 9l1-5h16l1 5"></path>
+                                        <path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"></path>
+                                        <path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path>
+                                    </svg>
+                                    <span>Minhas lojas</span>
+                                </div>
+                                <div class="dash-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-4-.86L3 21l1.86-5A9 9 0 1 1 21 12z">
+                                        </path>
+                                    </svg>
+                                    <span>Chat da loja</span>
+                                </div>
+                                <div class="dash-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                        </path>
+                                        <path d="M9.5 9.5a4.5 4.5 0 0 0 5 5"></path>
+                                    </svg>
+                                    <span>Números</span>
+                                </div>
+                                <div class="dash-item dash-item-multiline">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="6" cy="18" r="2"></circle>
+                                        <circle cx="6" cy="6" r="2"></circle>
+                                        <circle cx="18" cy="18" r="2"></circle>
+                                        <path d="M8 6h5a3 3 0 0 1 3 3v6"></path>
+                                        <path d="M8 18h8"></path>
+                                    </svg>
+                                    <span>Automações<br><small
+                                            style="font-size: 0.72rem; color: inherit; opacity: 0.85;">WooCommerce</small></span>
+                                </div>
+                            </nav>
+                        </aside>
+
+                        <!-- Middle Content Panel -->
+                        <div class="dash-flows">
+                            <div class="dash-section-header">
+                                <h2>Fluxos por status do pedido</h2>
+                            </div>
+
+                            <div class="flow-rows">
+                                <!-- Row 1: Pendente -->
+                                <div class="flow-row">
+                                    <div class="flow-icon status-pending">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#EAB308"
+                                            stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <polyline points="12 6 12 12 16 14"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="flow-info">
+                                        <span class="flow-name">Pagamento pendente</span>
+                                        <span class="flow-sub">Mensagem automática</span>
+                                    </div>
+                                    <span class="flow-count">128</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+
+                                <!-- Row 2: Processando -->
+                                <div class="flow-row">
+                                    <div class="flow-icon status-processing">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3B82F6"
+                                            stroke-width="2">
+                                            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flow-info">
+                                        <span class="flow-name">Processando</span>
+                                        <span class="flow-sub">Mensagem automática</span>
+                                    </div>
+                                    <span class="flow-count">342</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+
+                                <!-- Row 3: Concluido -->
+                                <div class="flow-row highlight-row">
+                                    <div class="flow-icon status-completed">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                            stroke-width="2">
+                                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="flow-info">
+                                        <span class="flow-name">Concluído</span>
+                                        <span class="flow-sub">Mensagem + PDF</span>
+                                    </div>
+                                    <span class="flow-count">265</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+
+                                <!-- Row 4: Cancelado -->
+                                <div class="flow-row">
+                                    <div class="flow-icon status-cancelled">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#EF4444"
+                                            stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <line x1="15" y1="9" x2="9" y2="15"></line>
+                                            <line x1="9" y1="9" x2="15" y2="15"></line>
+                                        </svg>
+                                    </div>
+                                    <div class="flow-info">
+                                        <span class="flow-name">Cancelado</span>
+                                        <span class="flow-sub">Mensagem automática</span>
+                                    </div>
+                                    <span class="flow-count">54</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+
+                                <!-- Row 5: Reembolsado -->
+                                <div class="flow-row">
+                                    <div class="flow-icon status-refunded">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F97316"
+                                            stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="M8 12h8"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="flow-info">
+                                        <span class="flow-name">Reembolsado</span>
+                                        <span class="flow-sub">Mensagem automática</span>
+                                    </div>
+                                    <span class="flow-count">23</span>
+                                    <label class="toggle-switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Panel: WhatsApp Live Preview -->
+                        <div class="dash-wa-preview">
+                            <div class="wa-preview-header">
+                                Preview WhatsApp
+                            </div>
+                            <div class="wa-screen">
+                                <div class="wa-topbar">
+                                    <div class="wa-avatar">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                                            <path
+                                                d="M21 11.5C21 16.75 16.75 21 11.5 21C9.6 21 7.8 20.4 6.3 19.4L3 20.5L4.1 17.2C3.1 15.7 2.5 13.9 2.5 12C2.5 6.75 6.75 2.5 12 2.5C17.25 2.5 21 6.75 21 11.5Z"
+                                                fill="#050B14" stroke="#2DF58C" stroke-width="2" />
+                                            <path d="M13 7L8.5 13.5H12L11 17.5L15.5 11H12L13 7Z" fill="#2DF58C" />
+                                        </svg>
+                                    </div>
+                                    <div class="wa-user-info">
+                                        <span class="wa-name">ZapNotify</span>
+                                        <span class="wa-status">online</span>
+                                    </div>
+                                </div>
+
+                                <div class="wa-chat-area">
+                                    <div class="wa-message-bubble">
+                                        <p>Olá, João! 👋</p>
+                                        <p>Seu pedido <strong>#1234</strong> foi concluído com sucesso.</p>
+                                        <p>Em anexo você encontra sua nota fiscal.</p>
+                                        <p>Obrigado pela compra!<br>Qualquer dúvida, estamos à disposição.</p>
+
+                                        <!-- Attachment Card -->
+                                        <div class="wa-attachment">
+                                            <div class="pdf-icon">PDF</div>
+                                            <div class="pdf-details">
+                                                <span class="pdf-name">nota-fiscal-1234.pdf</span>
+                                                <span class="pdf-size">154 KB</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="wa-meta">
+                                            <span class="wa-time">10:45</span>
+                                            <span class="wa-ticks">✓✓</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: FEATURES GRID (RECURSOS) -->
+    <section class="section features-section" id="produto">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Pare de avisar manualmente cada atualização do pedido.</h2>
+                <p class="section-subtitle">
+                    ZapNotify envia a mensagem certa, no momento certo, direto para o WhatsApp do seu cliente.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <polyline points="1 20 1 14 7 14"></polyline>
+                            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                        </svg>
+                    </div>
+                    <h3>Mensagens por status do pedido</h3>
+                    <p>Crie mensagens automáticas para cada status do WooCommerce.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Preview do WhatsApp</h3>
+                    <p>Veja exatamente como a mensagem chegará ao seu cliente.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <h3>PDFs e arquivos</h3>
+                    <p>Envie notas fiscais, comprovantes e arquivos dos produtos baixáveis.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Templates com variáveis</h3>
+                    <p>Personalize com nome, número do pedido, valor e muito mais.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Histórico de envios</h3>
+                    <p>Acompanhe o que foi enviado, para quem e quando.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="feature-card fade-up">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path
+                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Configuração simples</h3>
+                    <p>Integração rápida e fluxo pronto em poucos minutos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION COMO FUNCIONA -->
+    <section class="section workflow-section" id="como-funciona">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Configure uma vez. Deixe o fluxo trabalhar.</h2>
+            </div>
+
+            <!-- Workflow Horizontal Diagram -->
+            <div class="workflow-container fade-up">
+                <!-- Step 1 -->
+                <div class="workflow-step">
+                    <div class="step-card">
+                        <div class="step-icon woo-step-icon">WOO</div>
+                        <h4>WooCommerce</h4>
+                        <p>Sua loja</p>
+                    </div>
+                </div>
+
+                <div class="workflow-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#203855" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="workflow-step">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2">
+                                <circle cx="9" cy="21" r="1"></circle>
+                                <circle cx="20" cy="21" r="1"></circle>
+                                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                            </svg>
+                        </div>
+                        <h4>Mudança de status</h4>
+                        <p>Novo evento</p>
+                    </div>
+                </div>
+
+                <div class="workflow-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#203855" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="workflow-step">
+                    <div class="step-card">
+                        <div class="step-icon zap-step-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M21 11.5C21 16.75 16.75 21 11.5 21C9.6 21 7.8 20.4 6.3 19.4L3 20.5L4.1 17.2C3.1 15.7 2.5 13.9 2.5 12C2.5 6.75 6.75 2.5 12 2.5C17.25 2.5 21 6.75 21 11.5Z"
+                                    fill="#0D1A2C" stroke="#2DF58C" stroke-width="2" />
+                                <path d="M13 7L8.5 13.5H12L11 17.5L15.5 11H12L13 7Z" fill="#2DF58C" />
+                            </svg>
+                        </div>
+                        <h4>ZapNotify</h4>
+                        <p>Processa o evento</p>
+                    </div>
+                </div>
+
+                <div class="workflow-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#203855" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="workflow-step">
+                    <div class="step-card">
+                        <div class="step-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4>WhatsApp do cliente</h4>
+                        <p>Mensagem enviada</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflow Examples sub-section -->
+            <div class="workflow-examples-wrapper fade-up">
+                <h3 class="examples-title">Exemplos de fluxos</h3>
+                <div class="examples-grid">
+                    <!-- Example 1 -->
+                    <div class="example-card">
+                        <div class="example-icon icon-amber">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EAB308"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="example-content">
+                            <h4>Pagamento pendente</h4>
+                            <p>&rarr; mensagem automática</p>
+                        </div>
+                    </div>
+
+                    <!-- Example 2 -->
+                    <div class="example-card">
+                        <div class="example-icon icon-blue">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82F6"
+                                stroke-width="2">
+                                <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+                            </svg>
+                        </div>
+                        <div class="example-content">
+                            <h4>Pedido processando</h4>
+                            <p>&rarr; atualização no WhatsApp</p>
+                        </div>
+                    </div>
+
+                    <!-- Example 3 -->
+                    <div class="example-card">
+                        <div class="example-icon icon-green">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <div class="example-content">
+                            <h4>Pedido concluído</h4>
+                            <p>&rarr; mensagem + PDF</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION FUNCIONALIDADES ATUAIS -->
+    <section class="section current-features-section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>O que você já consegue fazer hoje</h2>
+            </div>
+
+            <div class="mini-cards-grid fade-up">
+                <div class="mini-card">
+                    <div class="mini-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2.5">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                        </svg>
+                    </div>
+                    <span>Integrar com WooCommerce</span>
+                </div>
+
+                <div class="mini-card">
+                    <div class="mini-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2.5">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <span>Enviar mensagem por status do pedido</span>
+                </div>
+
+                <div class="mini-card">
+                    <div class="mini-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2.5">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <span>Usar variáveis dinâmicas</span>
+                </div>
+
+                <div class="mini-card">
+                    <div class="mini-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2.5">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <span>Visualizar preview antes de publicar</span>
+                </div>
+
+                <div class="mini-card">
+                    <div class="mini-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2.5">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                    </div>
+                    <span>Enviar PDFs dos produtos baixáveis</span>
+                </div>
+
+                <div class="mini-card">
+                    <div class="mini-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C" stroke-width="2.5">
+                            <line x1="8" y1="6" x2="21" y2="6"></line>
+                            <line x1="8" y1="12" x2="21" y2="12"></line>
+                            <line x1="8" y1="18" x2="21" y2="18"></line>
+                            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <span>Acompanhar logs básicos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION ROADMAP (EM EVOLUÇÃO) -->
+    <section class="section roadmap-section">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Em evolução</h2>
+                <p class="section-subtitle">
+                    Estamos construindo novas funcionalidades para levar sua automação ainda mais longe.
+                </p>
+            </div>
+
+            <div class="roadmap-grid fade-up">
+                <!-- Roadmap 1 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <div class="roadmap-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#91A1B6"
+                                stroke-width="2">
+                                <circle cx="18" cy="18" r="3"></circle>
+                                <circle cx="6" cy="6" r="3"></circle>
+                                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                                <line x1="6" y1="9" x2="6" y2="21"></line>
+                            </svg>
+                        </div>
+                        <span class="badge-soon">Em breve</span>
+                    </div>
+                    <h3>Novas integrações</h3>
+                    <p>Conecte mais plataformas e amplie seus canais.</p>
+                </div>
+
+                <!-- Roadmap 2 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <div class="roadmap-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#91A1B6"
+                                stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <span class="badge-soon">Em breve</span>
+                    </div>
+                    <h3>Entrega de acesso automatizada</h3>
+                    <p>Envie acessos e links automaticamente.</p>
+                </div>
+
+                <!-- Roadmap 3 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <div class="roadmap-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#91A1B6"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 15 15"></polyline>
+                            </svg>
+                        </div>
+                        <span class="badge-soon">Em breve</span>
+                    </div>
+                    <h3>Sequências com atraso</h3>
+                    <p>Crie sequências de mensagens no tempo certo.</p>
+                </div>
+
+                <!-- Roadmap 4 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-header">
+                        <div class="roadmap-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#91A1B6"
+                                stroke-width="2">
+                                <circle cx="9" cy="21" r="1"></circle>
+                                <circle cx="20" cy="21" r="1"></circle>
+                                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                            </svg>
+                        </div>
+                        <span class="badge-soon">Em breve</span>
+                    </div>
+                    <h3>Recuperação de vendas</h3>
+                    <p>Automatize mensagens para recuperar vendas pendentes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PRICING (PLANOS) -->
+    <section class="section pricing-section" id="precos">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Planos simples para começar</h2>
+            </div>
+
+            <div class="pricing-grid fade-up">
+                <!-- Start Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <span class="plan-name">Start</span>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">79</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            1 WhatsApp
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            1 loja WooCommerce
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            até 1.000 automações/mês
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            PDFs e arquivos
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-full">Começar agora &rarr;</a>
+                </div>
+
+                <!-- Pro Plan (Featured) -->
+                <div class="pricing-card pricing-card-featured">
+                    <div class="popular-badge">Mais escolhido ⭐</div>
+                    <div class="plan-header">
+                        <span class="plan-name">Pro</span>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">149</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            2 WhatsApps
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            até 5.000 automações/mês
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            templates avançados
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            PDFs
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            prioridade de suporte
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">Começar agora &rarr;</a>
+                </div>
+
+                <!-- Scale Plan -->
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <span class="plan-name">Scale</span>
+                        <div class="plan-price">
+                            <span class="currency">R$</span>
+                            <span class="amount">297</span>
+                            <span class="period">/mês</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            5 WhatsApps
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            até 20.000 automações/mês
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            automações avançadas
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            webhooks
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2DF58C"
+                                stroke-width="2.5">
+                                <path d="M20 6L9 17L4 12" />
+                            </svg>
+                            suporte prioritário
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-full">Começar agora &rarr;</a>
+                </div>
+            </div>
+
+            <div class="pricing-footer-note fade-up">
+                <span class="lock-icon">🔒</span> Cancelamento fácil. Sem fidelidade.
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION FAQ -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-header text-center fade-up">
+                <h2>Perguntas frequentes</h2>
+            </div>
+
+            <div class="faq-accordion fade-up">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Funciona com WooCommerce?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim. Atualmente o WooCommerce é a integração principal disponível no ZapNotify.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Posso enviar PDFs?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim. O ZapNotify pode enviar automaticamente PDFs e arquivos associados aos produtos e
+                            pedidos configurados.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Preciso configurar mensagens manualmente?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Você configura seus templates uma vez e o ZapNotify utiliza essas mensagens automaticamente
+                            conforme os eventos do WooCommerce.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Vocês terão novas integrações?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim. Novas integrações estão previstas no roadmap do ZapNotify, mas atualmente o foco é
+                            oferecer a melhor experiência possível com WooCommerce.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Posso testar antes?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Crie sua conta e configure seu fluxo para conhecer o funcionamento do ZapNotify.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CTA FINAL -->
+    <section class="section final-cta-section">
+        <div class="container">
+            <div class="final-cta-box fade-up">
+                <div class="cta-left">
+                    <div class="cta-zap-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M21 11.5C21 16.75 16.75 21 11.5 21C9.6 21 7.8 20.4 6.3 19.4L3 20.5L4.1 17.2C3.1 15.7 2.5 13.9 2.5 12C2.5 6.75 6.75 2.5 12 2.5C17.25 2.5 21 6.75 21 11.5Z"
+                                fill="#07111F" stroke="#2DF58C" stroke-width="2" />
+                            <path d="M13 7L8.5 13.5H12L11 17.5L15.5 11H12L13 7Z" fill="#2DF58C" />
+                        </svg>
+                    </div>
+                    <div class="cta-text">
+                        <h2>Automatize o pós-venda<br>da sua loja no <span class="text-green">WhatsApp.</span></h2>
+                        <p>Menos tarefas manuais. Mais clareza para você e seus clientes.</p>
+                    </div>
+                </div>
+                <div class="cta-right">
+                    <a href="#precos" class="btn btn-primary btn-large">Começar agora &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column Brand -->
+                <div class="footer-col footer-brand">
+                    <a href="#" class="logo" aria-label="ZapNotify Início">
+                        <img src="logo.png" alt="ZapNotify" class="logo-img" height="34">
+                    </a>
+                    <p class="brand-desc">Automação de notificações para WooCommerce no WhatsApp.</p>
+                </div>
+
+                <!-- Column Produto -->
+                <div class="footer-col">
+                    <h4>Produto</h4>
+                    <ul>
+                        <li><a href="#produto">Visão geral</a></li>
+                        <li><a href="#produto">Funcionalidades</a></li>
+                        <li><a href="#precos">Planos e preços</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column Recursos -->
+                <div class="footer-col">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#como-funciona">Como funciona</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Column Suporte -->
+                <div class="footer-col">
+                    <h4>Suporte</h4>
+                    <p class="footer-support-email"><a
+                            href="mailto:suporte@zapnotify.com.br">suporte@zapnotify.com.br</a></p>
+                    <p class="footer-support-hours">Seg a Sex, 9h às 18h</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ZapNotify. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
