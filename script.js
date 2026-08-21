@@ -136,4 +136,25 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    /* ------------------------------------------------------------------------
+       7. CHAT SHOWCASE TABS INTERACTION
+       ------------------------------------------------------------------------ */
+    const chatTabBtns = document.querySelectorAll('.chat-tab-btn');
+    const chatTabPanes = document.querySelectorAll('.chat-tab-pane');
+
+    chatTabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const targetTab = btn.getAttribute('data-tab');
+
+            chatTabBtns.forEach(b => b.classList.remove('active'));
+            chatTabPanes.forEach(p => p.classList.remove('active'));
+
+            btn.classList.add('active');
+            const targetPane = document.getElementById(`tab-${targetTab}`);
+            if (targetPane) {
+                targetPane.classList.add('active');
+            }
+        });
+    });
 });
